@@ -1,0 +1,13 @@
+Een Raspberry Pi werd ingesteld met de benodigde software en de camera-interface werd ingeschakeld via het hulpprogramma raspi-config. Hierdoor kon de Raspberry Pi beelden vastleggen met behulp van de Raspberry Pi Camera Module. De camera werd geïnitialiseerd en getest om er zeker van te zijn dat hij functioneerde. Nadat de camera geactiveerd was, werd de Raspberry Pi opnieuw opgestart om de wijzigingen toe te passen.
+
+Na de installatie van de hardware werden de vereiste softwarebibliotheken geïnstalleerd. De picamera2-bibliotheek, die is ontworpen voor de Raspberry Pi cameramodule, werd gekozen voor het vastleggen van beelden. Daarnaast werd OpenCV geïnstalleerd voor beeldverwerking, dat gereedschappen biedt voor het aanpassen van het formaat, weergeven en manipuleren van afbeeldingen.
+
+Er werd een Python-script gemaakt om te communiceren met de camera, beelden vast te leggen en weer te geven. Dit script bevestigde dat de camera operationeel was en bood een mechanisme om de beelden te verwerken.
+
+Vervolgens werd TensorFlow Lite geïnstalleerd op de Raspberry Pi om modellen voor machinaal leren te kunnen uitvoeren. TensorFlow Lite, een lichtgewicht versie van TensorFlow, is geoptimaliseerd voor randapparaten en biedt een manier om AI-modellen efficiënt uit te voeren. Na de installatie werd een vooraf getraind AI-model, in TensorFlow Lite-formaat (.tflite) of in TensorFlow's .h5-formaat, overgebracht naar de Raspberry Pi voor inferentietaken. Dit model was bedoeld om objectdetectie of beeldclassificatie uit te voeren op de vastgelegde beelden.
+
+Er werd een apart Python-script gemaakt om de camera te integreren met TensorFlow Lite. Dit script laadde het AI-model en voerde inferentie uit op de beelden die door de camera waren vastgelegd. Het script verwerkte de beelden en gebruikte het model om voorspellingen te doen, zoals het herkennen van specifieke objecten of het uitvoeren van classificatietaken.
+
+Tijdens de installatie deden zich geheugenproblemen voor omdat het uitvoeren van AI-modellen op een Raspberry Pi veel middelen vergt. Om dit te verhelpen werd het wisselgeheugen uitgebreid om meer virtueel geheugen te krijgen en geheugengerelateerde fouten tijdens het verwerken te voorkomen.
+
+Op dit moment is het systeem in staat om in realtime beelden vast te leggen van de Raspberry Pi Camera, deze beelden te verwerken met behulp van een machine-learning model en inferentietaken uit te voeren zoals objectdetectie of beeldclassificatie. Deze opzet kan worden gebruikt als basis voor toepassingen zoals geautomatiseerde bewaking, surveillance of andere AI-gestuurde visuele taken op randapparaten zoals de Raspberry Pi.
